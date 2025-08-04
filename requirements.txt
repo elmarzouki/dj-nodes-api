@@ -1,0 +1,5 @@
+Django>=4.2
+djangorestframework
+celery>=5.3
+redis
+gunicorn
